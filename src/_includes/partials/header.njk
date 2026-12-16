@@ -1,6 +1,6 @@
 <header class="site-header{% if headerOverlay %} site-header--overlay{% endif %}">
   <div class="container site-header__bar">
-    <a class="wordmark" href="/" aria-label="Therefore Tech, home">Therefore Tech</a>
+    <a class="wordmark" href="/" aria-label="Therefore Tech, home">{% set cls = "logo--header" %}{% include "partials/logo.njk" %}</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul class="site-nav__list" role="list">

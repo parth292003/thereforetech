@@ -25,7 +25,7 @@
 .hero__line {
   /* The animated rule replaces the static rule beneath the homepage wordmark and navigation. */
   display: block; width: 100%; max-width: none;
-  height: var(--space-7); margin-top: calc(-1 * var(--space-4));
+  height: var(--space-7); margin-top: calc(-1 * var(--space-6));   /* sits close under the nav (Parth) */
   overflow: visible; pointer-events: none;
 }
 .hero__line path { fill: none; stroke: var(--color-ink); stroke-width: 1.25; vector-effect: non-scaling-stroke; }
